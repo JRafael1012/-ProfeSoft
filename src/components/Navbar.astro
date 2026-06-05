@@ -1,0 +1,37 @@
+---
+const title = Astro.props.title ?? 'ProfeSoft';
+---
+<header class="sticky top-0 z-30 border-b border-slate-800 bg-slate-950/95 backdrop-blur-xl">
+  <div class="mx-auto flex h-16 max-w-[1400px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6">
+    <div>
+      <p class="text-xs uppercase tracking-[0.35em] text-slate-500">Semana 1</p>
+      <h1 class="text-lg font-semibold text-white">{title}</h1>
+    </div>
+
+    <div class="flex flex-1 items-center justify-end gap-3 min-w-[220px]">
+      <label class="relative hidden max-w-sm flex-1 md:block">
+        <span class="sr-only">Buscar</span>
+        <span class="pointer-events-none absolute inset-y-0 left-4 flex items-center text-slate-500">🔍</span>
+        <input type="search" placeholder="Buscar tareas..." class="w-full rounded-full border border-slate-800 bg-slate-950/90 py-2.5 pl-12 pr-4 text-sm text-slate-100 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20" />
+      </label>
+
+      <button class="hidden h-11 items-center gap-2 rounded-full border border-slate-800 bg-slate-900 px-4 text-sm text-slate-200 transition hover:border-slate-600 hover:bg-slate-800 md:flex">
+        <span class="text-sky-400">＋</span>
+        Nuevo
+      </button>
+
+      <div class="hidden items-center gap-2 rounded-full bg-slate-900/90 px-3 py-2 text-sm text-slate-300 md:flex">
+        <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+        Online
+      </div>
+
+      <div class="flex items-center gap-3 rounded-full bg-slate-900/90 px-3 py-2 text-sm text-slate-200">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-indigo-500 text-base font-semibold text-white">P</span>
+        <div class="min-w-0">
+          <p class="truncate text-sm font-semibold text-white">Profesor</p>
+          <p class="truncate text-xs text-slate-500">Panel docente</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
