@@ -1,0 +1,17 @@
+---
+import '../styles/global.css';
+const title = Astro.props.title ?? 'ProfeSoft';
+---
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Panel profesional ProfeSoft para docentes, con dashboard, login y navegación clara." />
+    <title>{title}</title>
+  </head>
+  <body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+    <div class="min-h-screen bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.16),transparent_28%),radial-gradient(circle_at_10%_40%,_rgba(96,165,250,0.08),transparent_30%),linear-gradient(180deg,#020617_0%,#07111f_100%)]">
+      <slot />
+    </div>
+  </body>
+</html>

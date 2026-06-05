@@ -1,0 +1,72 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Login | ProfeSoft">
+  <main class="grid min-h-screen place-items-center bg-slate-950 px-4 py-10 text-slate-100">
+    <section class="grid w-full max-w-5xl gap-8 overflow-hidden rounded-[32px] border border-slate-800 bg-slate-900/95 shadow-[0_35px_120px_-30px_rgba(15,23,42,0.8)] backdrop-blur-xl md:grid-cols-[1.1fr_0.9fr]">
+      <div class="p-8 sm:p-10">
+        <div class="space-y-3">
+          <p class="text-sm uppercase tracking-[0.35em] text-slate-400">Bienvenido</p>
+          <h1 class="text-4xl font-semibold text-white">Acceso docente profesional</h1>
+          <p class="max-w-xl text-slate-400">Inicia sesión para administrar clases, ver métricas y coordinar con tu equipo desde un panel claro y atractivo.</p>
+        </div>
+
+        <form class="mt-10 space-y-6">
+          <label class="block text-sm text-slate-300">
+            Correo electrónico
+            <input type="email" placeholder="usuario@profesoft.local" class="mt-3 w-full rounded-3xl border border-slate-800 bg-slate-950 px-4 py-4 text-sm text-white outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20" />
+          </label>
+
+          <label class="block text-sm text-slate-300">
+            Contraseña
+            <input type="password" placeholder="********" class="mt-3 w-full rounded-3xl border border-slate-800 bg-slate-950 px-4 py-4 text-sm text-white outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20" />
+          </label>
+
+          <div class="flex items-center justify-between text-sm text-slate-400">
+            <label class="inline-flex items-center gap-2">
+              <input type="checkbox" class="h-4 w-4 rounded border-slate-700 bg-slate-950 text-sky-500 focus:ring-sky-500" />
+              Recordarme
+            </label>
+            <a href="#" class="text-sky-400 transition hover:text-sky-300">¿Olvidaste tu contraseña?</a>
+          </div>
+
+          <button type="button" class="w-full rounded-full bg-gradient-to-r from-sky-500 via-indigo-500 to-violet-500 px-5 py-4 text-sm font-semibold text-white transition hover:scale-[1.01] hover:shadow-[0_20px_60px_-40px_rgba(56,189,248,0.85)]">
+            Entrar al panel
+          </button>
+        </form>
+
+        <div class="mt-8 rounded-3xl bg-slate-950/80 p-5 text-sm text-slate-300">
+          <p class="font-semibold text-white">Cuenta demo</p>
+          <p class="mt-2">usuario@profesoft.local / password</p>
+        </div>
+      </div>
+
+      <div class="relative flex items-center justify-center overflow-hidden rounded-[28px] bg-gradient-to-b from-slate-950/95 to-slate-900/70 p-8 text-slate-300">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(59,130,246,0.18),transparent_32%)]" />
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,_rgba(168,85,247,0.14),transparent_28%)]" />
+        <div class="relative z-10 space-y-6">
+          <span class="inline-flex rounded-full bg-slate-900/90 px-4 py-2 text-xs uppercase tracking-[0.35em] text-slate-400">Para profesores</span>
+          <div class="space-y-3">
+            <h2 class="text-3xl font-semibold text-white">Diseño claro y confiable</h2>
+            <p class="text-slate-400">Toda la información organizada para que cualquier docente entienda el flujo y comience a usarlo rápidamente.</p>
+          </div>
+
+          <div class="grid gap-4">
+            <div class="rounded-3xl border border-slate-800 bg-slate-950/90 p-4">
+              <p class="text-xs uppercase tracking-[0.35em] text-slate-500">Progress</p>
+              <p class="mt-3 text-2xl font-semibold text-white">82%</p>
+              <div class="mt-4 h-2 overflow-hidden rounded-full bg-slate-800">
+                <div class="h-full w-[82%] rounded-full bg-gradient-to-r from-sky-500 to-indigo-500"></div>
+              </div>
+            </div>
+            <div class="rounded-3xl border border-slate-800 bg-slate-950/90 p-4">
+              <p class="text-xs uppercase tracking-[0.35em] text-slate-500">Tareas</p>
+              <p class="mt-3 text-2xl font-semibold text-white">24 pendientes</p>
+              <p class="mt-2 text-sm text-slate-400">Con métricas claras y botones fáciles de usar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>
